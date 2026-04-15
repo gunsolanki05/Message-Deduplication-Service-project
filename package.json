@@ -1,0 +1,27 @@
+{
+  "name": "message-deduplication-service",
+  "version": "1.0.0",
+  "description": "A RESTful Message Deduplication Service using Node.js, Express.js, and MongoDB with SHA-256 hashing",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "deduplication",
+    "nodejs",
+    "express",
+    "mongodb",
+    "sha256"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.3.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

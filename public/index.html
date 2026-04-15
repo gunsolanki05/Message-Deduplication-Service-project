@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Message Deduplication Service</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Message Deduplication Service</h1>
+        <p>Prevent duplicate messages using SHA-256 hashing and MongoDB</p>
+      </header>
+
+      <main>
+        <section class="submit-section">
+          <h2>Submit Message</h2>
+          <form id="messageForm">
+            <div class="form-group">
+              <label for="messageInput">Message Content:</label>
+              <textarea
+                id="messageInput"
+                name="message"
+                placeholder="Enter your message here..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              Submit Message
+            </button>
+          </form>
+          <div id="submitResult" class="result"></div>
+        </section>
+
+        <section class="messages-section">
+          <h2>Stored Messages</h2>
+          <div class="controls">
+            <button id="loadMessagesBtn" class="btn btn-secondary">
+              Load Messages
+            </button>
+            <button id="clearMessagesBtn" class="btn btn-danger">
+              Clear All Messages
+            </button>
+          </div>
+          <div id="messagesList" class="messages-list"></div>
+        </section>
+
+        <section class="hash-check-section">
+          <h2>Check Hash</h2>
+          <form id="hashForm">
+            <div class="form-group">
+              <label for="hashInput">Hash Value:</label>
+              <input
+                type="text"
+                id="hashInput"
+                name="hash"
+                placeholder="Enter SHA-256 hash to check..."
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn-secondary">Check Hash</button>
+          </form>
+          <div id="hashResult" class="result"></div>
+        </section>
+      </main>
+
+      <footer>
+        <p>
+          &copy; 2024 Message Deduplication Service. Built with Node.js,
+          Express.js, and MongoDB.
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
